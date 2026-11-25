@@ -1303,7 +1303,53 @@
           "weekly_return": 0.0189
         }
       ]
+    },
+    {
+      "date": "2026-11-20",
+      "total_value": 9274863.42,
+      "funds": [
+        {
+          "name": "九坤多策略天行1号量化私募证券投资基金",
+          "shares": 1919333.23,
+          "market_value": 2782457.38,
+          "product_nav": 466129483.85,
+          "unit_nav": 1.4497,
+          "cumulative_nav": 1.4497,
+          "adjusted_nav": 1.4497,
+          "weekly_return": -0.0288
+        },
+        {
+          "name": "九坤量化混合私募12号私募证券投资基金",
+          "shares": 919533.37,
+          "market_value": 1386656.32,
+          "product_nav": null,
+          "unit_nav": 1.508,
+          "cumulative_nav": 2.198,
+          "adjusted_nav": 2.5485,
+          "weekly_return": -0.1566
+        },
+        {
+          "name": "九坤量化混合私募11号私募证券投资基金",
+          "shares": 1081937.09,
+          "market_value": 1609165.03,
+          "product_nav": null,
+          "unit_nav": 1.4873,
+          "cumulative_nav": 1.4873,
+          "adjusted_nav": 1.4873,
+          "weekly_return": -0.1548
+        },
+        {
+          "name": "九坤量化混合私募8号私募证券投资基金",
+          "shares": 1951219.13,
+          "market_value": 3496584.68,
+          "product_nav": null,
+          "unit_nav": 1.792,
+          "cumulative_nav": 1.792,
+          "adjusted_nav": 1.792,
+          "weekly_return": -0.0218
+        }
+      ]
     }
   ],
-  "last_updated": "2026-11-18 05:12:10"
+  "last_updated": "2026-11-25 06:08:39"
 }
